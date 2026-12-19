@@ -4,6 +4,8 @@
 
 <img width="300" height="170" alt="1000021349" src="https://github.com/user-attachments/assets/b2debd12-6123-4412-b56f-542257ff79ec" />
 
+[✮](https://rentry.co/randyx) ; [✮](https://katatomicc.atabook.org/) ; [✮](https://colormytree.me/2026/01KBCVSWWXKS2NQH44FJ6XNG31) ; [✮](https://butchvesto.straw.page)
+
 if youre a friend, feel free to ask for my discord!
 
 </div>
